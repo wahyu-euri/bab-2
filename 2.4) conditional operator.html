@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 09.if_else.html
+        const user = "Admin";
+        let result = "";
+
+        if (user === "Admin") {
+        result = "Welcome, admin";
+        }
+        else {
+        result = "User not found";
+        }
+        console.log(result); 
+
+        // 10.conditional_operator_1.html
+        const orang = "Admin";
+        const view = (user === "Admin") ? "Welcome, admin" : "User not found";
+
+        console.log(view);
+
+        // 10.conditional_operator_2.html
+        const pengguna = "Rudi";
+        const tampilan = (pengguna === "Admin") ? "Welcome, admin" : "User not found";
+
+        console.log(tampilan);
+
+        // 11.conditional_operator_2.html
+        const masuk = "100";
+
+        const result1 = Number.isInteger(masuk) ? "valid" : "invalid";
+        console.log(result1);
+
+        const result2 = (typeof masuk === "string") ? "valid" : "invalid";
+        console.log(result2); 
+
+        // 12.conditional_operator_3.html
+        const nilai = "100";
+        const tampil =`<div class="${Number.isInteger(nilai) ? 'valid' : 'invalid'}">`;
+        
+        console.log(tampil);
+    </script>
+</body>
+</html>
