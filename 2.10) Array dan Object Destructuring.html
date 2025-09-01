@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 34.destructuring_1.html
+        let mahasiswa = ["Andi","Lisa","Eko"];
+        let [a, b, c] = mahasiswa;
+
+        console.log(a);
+        console.log(b);
+        console.log(c);
+
+        // 35.destructuring_2.html
+        let siswa = {
+        nama: "Eka",
+        umur: 19,
+        jurusan: "Teknik Informatika",
+        };
+
+        let {nama, umur} = mahasiswa;
+
+        console.log(nama);
+        console.log(umur);
+
+        // 36.destructuring_3.html
+        const dataMahasiswa = () => {
+        return {nama: "Eka", umur: 19, jurusan: "Teknik Informatika"}
+        }
+
+        let {name, age} = dataMahasiswa();
+
+        console.log(name);
+        console.log(age);
+
+        // 37.destructuring_4.html
+        const datasiswa = () => {
+        return {nama: "Eka", umur: 19, jurusan: "Teknik Informatika"}
+        }
+
+        let {nama: namaMahasiswa, umur: umurMahasiswa} = datasiswa();
+
+        console.log(namaMahasiswa); // Eka
+        console.log(umurMahasiswa);
+    </script>
+</body>
+</html>

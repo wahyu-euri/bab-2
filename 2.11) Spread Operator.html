@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 38.spread_operator_array.html
+        let arr1 = [10, 20, 30];
+        let arr2 = [100, 200, 300];
+
+        let arr3 = [...arr1,...arr2]
+        console.log(arr3);
+
+        let arr4 = [...arr1, 40, 50]
+        console.log(arr4);
+
+        let arr5 = [30, 40, 50, ...arr1]
+        console.log(arr5);
+
+        // 39.spread_operator_object.html
+        let mahasiswa = {
+        nama: "Eka",
+        umur: 19,
+        jurusan: "Teknik Informatika"
+        };
+
+        let mahasiswa1 = {
+        ...mahasiswa,
+        umur: 20,
+        tempatLahir: "Jakarta"
+        }
+
+        console.log(mahasiswa1);
+
+        // 39a.spread_operator_addition_1.html
+        let siswa = {
+        nama: "Eka",
+        umur: 19,
+        jurusan: "Teknik Informatika"
+        
+        };
+
+        let umur = 20;
+        let tempatLahir = "Jakarta";
+
+        let siswa1 = {
+        ...mahasiswa,
+        umur: umur,
+        tempatLahir: tempatLahir
+        }
+
+        console.log(siswa1);
+    </script>
+</body>
+</html>

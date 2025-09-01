@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 50.synchronous_js.html
+        const getUserSync = () => "Rudi";
+
+        console.log("Start...");
+        console.log(getUserSync());
+        console.log("Finish");
+
+        // 51.asynchronous_js_problem_1.html
+        const getUserAsync1 = () => {
+            setTimeout(() => "Rudi", 2000);
+        };
+
+        console.log("Start...");
+        console.log(getUserAsync1());
+        console.log("Finish");
+
+        // 52.asynchronous_js_problem_2.html
+        const getUserAsync2 = () => {
+            setTimeout(() => {
+                console.log("processing done!");
+                return "Rudi";
+            }, 2000);
+        };
+
+        console.log("Start...");
+        console.log(getUserAsync2());
+        console.log("Finish");
+
+        // 53.promise_resolve.html
+        const getUserPromiseResolve = () => {
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    resolve("Rudi");
+                }, 2000);
+            });
+        };
+
+        console.log("Start...");
+        getUserPromiseResolve().then((userName) => console.log(userName));
+        console.log("Finish");
+
+        // 54.promise_reject.html
+        const getUserPromiseReject = () => {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    // resolve("Rudi");
+                    reject("Something wrong...");
+                }, 2000);
+            });
+        };
+
+        console.log("Start...");
+        getUserPromiseReject()
+            .then((userName) => console.log(userName))
+            .catch((error) => console.log(error));
+        console.log("Finish");
+
+        // 55.await_resolve.html
+        const getUserAwaitResolve = () => {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    resolve("Rudi");
+                    reject("Something wrong...");
+                }, 2000);
+            });
+        };
+
+        const tryGetNameResolve = async () => {
+            let userName = await getUserAwaitResolve();
+            console.log(userName);
+        };
+
+        console.log("Start...");
+        tryGetNameResolve();
+        console.log("Finish");
+
+        // 56.await_reject.html
+        const getUserAwaitReject = () => {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    // resolve("Rudi");
+                    reject("Something wrong...");
+                }, 2000);
+            });
+        };
+
+        const tryGetNameReject = async () => {
+            try {
+                let userName = await getUserAwaitReject();
+                console.log(userName);
+            } catch (error) {
+                console.log(error);
+            }
+        };
+
+        console.log("Start...");
+        tryGetNameReject();
+        console.log("Finish");
+    </script>
+</body>
+
+</html>

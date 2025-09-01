@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 17.normal_function.html
+        function kuadrat(a){
+        return a*a;
+        }
+        console.log(kuadrat(5)); 
+
+        // 18.normal_function_const.html
+        const kuadrat = function(a){
+        return a*a;
+        }
+        console.log(kuadrat(5));
+
+        // 19.arrow_notation_1.html
+        const kuadrat = (a) => {
+        return a*a;
+        }
+        console.log(kuadrat(5)); 
+
+        // 20.arrow_notation_2.html
+        const kuadrat = (a) => a*a;
+        console.log(kuadrat(5)); 
+
+        // 21.arrow_notation_3.html
+        const kuadrat = a => a*a;
+        console.log(kuadrat(5));
+
+        // 22.arrow_notation_4.html
+        const generateRandom = () => Math.floor(Math.random() * 10) + 1;
+        console.log(generateRandom());
+
+        // 23.arrow_notation_5.html
+        // const generateRandom = (start, end) =>
+        // Math.floor(Math.random() * (end - start + 1)) + start;
+
+        // console.log(generateRandom(10, 20));
+
+        // 24.arrow_notation_6.html
+        // const generateRandom = (start = 1, end = 10) =>
+        // Math.floor(Math.random() * (end - start + 1)) + start;
+            
+        // console.log(generateRandom());
+        // console.log(generateRandom(5));
+        // console.log(generateRandom(10, 20));
+    </script>
+</body>
+</html>

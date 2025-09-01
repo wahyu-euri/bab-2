@@ -9,6 +9,35 @@
     <h1>Belajar JavaScript (ES6)</h1>
 
     <script>
+        // 13.logical_operator.html
+        let user = "Rudi";
+        let password = "qwerty";
+
+        if ((user === "Admin") && (password === "qwerty")) {
+        console.log("Welcome, admin")
+        }
+
+        // 14.short_circuit_conditional_1.html
+        let pengguna;
+
+        user = "Rudi";
+        (pengguna === "Admin") && console.log("Welcome, admin");
+
+        pengguna = "Admin";
+        (pengguna === "Admin") && console.log("Welcome, admin");
+
+        // 15.short_circuit_conditional_2.html
+        let orang = "Admin";
+
+        (orang === "Admin") ? console.log("Welcome, admin") : "";
+        (orang === "Admin") && console.log("Welcome, admin"); 
+
+        // 16.short_circuit_conditional_3.html
+        let userr = "Admin";
+        let passwordd = "qwerty";
+
+        (userr === "Admin") && (passwordd === "12345") && console.log("Welcome, admin");
+        (userr === "Admin") && (passwordd === "qwerty") && console.log("Welcome, admin");
     </script>
 </body>
 </html>

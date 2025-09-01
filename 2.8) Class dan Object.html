@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 27.class.html
+        class Laptop {
+        constructor (milik, merk){
+        this.milik = milik
+        this.merk = merk
+        }
+        hidupkanLaptop(){
+        
+        return `Hidupkan laptop ${this.merk} milik ${this.milik}`;
+        }
+        }
+
+        let laptopRudi = new Laptop("Rudi","Asus");
+        console.log(laptopRudi.merk);
+        console.log(laptopRudi.milik);
+        console.log(laptopRudi.hidupkanLaptop());
+
+        // 28.object_1.html
+        let laptopwahyu = {
+        milik: "wahyu",
+        merk: "Asus",
+        hidupkanLaptop(){
+        return `Hidupkan laptop ${this.merk} milik ${this.milik}`;
+        }
+        }
+
+        console.log(laptopwahyu.merk);
+        console.log(laptopwahyu.milik);
+        console.log(laptopwahyu.hidupkanLaptop());
+
+        // 29.object_2.html
+        let laptopvalen = {
+        milik: "valen",
+        merk: "Asus",
+        hidupkanLaptop : () => `Hidupkan laptop ${this.merk} milik ${this.milik}`
+        }
+
+
+
+        console.log(laptopvalen.merk);
+        console.log(laptopvalen.milik);
+        console.log(laptopvalen.hidupkanLaptop());
+
+        // 30.object_this.html
+        let laptophezki = {
+        milik: "hezki",
+        merk: "Asus",
+        foo () { return this },
+        bar: () => this
+        }
+
+        console.log( laptophezki.foo() );
+        console.log( laptophezki.bar() );
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 24.function_first_class_1.html
+        function total (a, b, cari) {
+        return cari(a, b);
+        }
+        
+        function tambah (x, y) {
+        return x + y
+        }
+        
+        console.log( total(5,10,tambah) )
+
+        // 25.function_first_class_2.html
+        const total = (a, b, cari) => cari(a, b);
+        const tambah = (x, y) => x + y;
+        
+        console.log( total(5,10,tambah) )
+
+        // 26.function_first_class_3.html
+        const total = (a, b, cari) => cari(a, b);
+        
+        console.log( total(5,10,(x, y) => x + y) )
+    </script>
+</body>
+</html>

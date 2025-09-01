@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+
+    <script>
+        // 44.array_foreach.html
+        let arr = [10, 20, 30, 40];
+        
+        arr.forEach(function (val, key) {
+            console.log(`Nilai array di index-${key} adalah ${val}`);
+        });
+
+        // 45.array_foreach_arrow.html
+        let arrr = [10, 20, 30, 40];
+        
+        arrr.forEach(
+            (val, key) => console.log(`Nilai array di index-${key} adalah ${val}`)
+     );
+
+        // 46.array_foreach_kuadrat.html
+        let ar = [10, 20, 30, 40];
+        arKuadrat = [];
+        
+        ar.forEach((val) => arKuadrat.push(val * val));
+        
+        console.log(arrKuadrat);
+
+        // 47.array_map.html
+        let arrrr = [10, 20, 30, 40];
+        let arrrrKuadrat = arrrr.map((val) => val * val);
+        
+        console.log(arrrrKuadrat);
+
+        // 48.array_map_object.html
+        const mahasiswas = [
+            {
+                nama: "Eka",
+                umur: 19,
+                jurusan: "Teknik Informatika"
+            },
+            {
+                nama: "Lisa",
+                umur: 18,
+                jurusan: "Sistem Informasi"
+
+            },
+            {
+                nama: "Rudi",
+                umur: 19,
+                jurusan: "Teknik Elektro"
+            }
+        ];
+        const prosesMahasiswa = (mahasiswa) =>
+            `<p>${mahasiswa.nama} (${mahasiswa.umur}), ${mahasiswa.jurusan}</p>`;
+        
+        const formatMahasiswas = mahasiswas.map(prosesMahasiswa);
+        
+        console.log(formatMahasiswas);
+
+    </script>
+</body>
+</html>
+
+<!-- 49.array_map_render.html
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Uncover</title>
+</head>
+
+<body>
+    <h1>Belajar JavaScript (ES6)</h1>
+    <div id="root"></div>
+    <button onclick="renderData()">Tampilkan Data Mahasiswa</button>
+    <script>
+        const mahasiswas = [
+            {
+                nama: "Eka",
+                umur: 19,
+                jurusan: "Teknik Informatika"
+            },
+            {
+                nama: "Lisa",
+                umur: 18,
+                jurusan: "Sistem Informasi"
+            },
+            {
+                nama: "Rudi",
+                umur: 19,
+                jurusan: "Teknik Elektro"
+            }
+        ];
+        const prosesMahasiswa = (mahasiswa) =>
+            `<p>${mahasiswa.nama} (${mahasiswa.umur} tahun) -
+<i>${mahasiswa.jurusan}</i></p>`;
+        const formatMahasiswas = mahasiswas.map(prosesMahasiswa);
+        const renderData = () => {
+            document.getElementById('root').innerHTML = formatMahasiswas.join("");
+        }
+    </script>
+</body>
+
+</html> -->
